@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=ApkStart Linux
+Comment=Install and launch Android apps on Linux
+Exec=apkstart-linux
+Icon=apkstart-linux
+Terminal=false
+Categories=Utility;System;
+StartupNotify=true
