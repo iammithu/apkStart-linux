@@ -226,8 +226,8 @@ The Debian package installs the ApkStart Linux shell and its desktop integration
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/apkstart-linux.git
-cd apkstart-linux
+git clone https://github.com/iammithu/apkStart-linux.git
+cd apkStart-linux
 ```
 
 Make the scripts executable and install the application for the current user:
